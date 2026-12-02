@@ -1,160 +1,236 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#11100f">
-  <meta name="description" content="A beautiful premium wedding invitation">
-  <title>Wedding Invitation</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Warmly Invites — Digital Wedding, Birthday &amp; Housewarming Invitations</title>
+<meta name="description" content="Beautiful e-invitation websites for weddings, housewarming, birthdays and more, with countdown, Google Maps and WhatsApp sharing. ₹1,000 per page.">
+<meta property="og:title" content="Warmly Invites — Digital Invitations">
+<meta property="og:description" content="Your celebration, one beautiful link. Wedding, housewarming, birthday e-invitations at ₹1,000 per page.">
+<meta property="og:url" content="https://warmlyinvites.com">
+<link rel="canonical" href="https://warmlyinvites.com">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E💌%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Montserrat:wght@400;500;600&family=Noto+Serif+Malayalam:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf6ee;--card:#fff;--ink:#2a1a1f;--muted:#6f5d62;--wine:#6e1f36;--wine2:#8d2c49;--gold:#b8923a;--line:rgba(110,31,54,.16);--soft:#f3e9da}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 .95rem/1.75 'Montserrat',system-ui,sans-serif;overflow-x:hidden}
+.serif{font-family:'Cormorant Garamond',Georgia,serif}
+.script{font-family:'Great Vibes',cursive;font-weight:400}
+.ml{font-family:'Noto Serif Malayalam',serif}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:40px;border:1px solid var(--wine);background:var(--wine);color:#fff;font:600 .82rem 'Montserrat',sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:var(--wine2)}
+.btn.ghost{background:transparent;color:var(--wine)}
+.btn.wa{background:#1f8f4e;border-color:#1f8f4e}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+nav{position:sticky;top:0;z-index:30;background:rgba(251,246,238,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:62px}
+.logo{font-size:1.9rem;color:var(--wine);text-decoration:none;line-height:1}
+.logo small{font:600 .62rem 'Montserrat';letter-spacing:.2em;color:var(--gold);display:block;margin-top:2px}
+nav ul{display:flex;gap:22px;list-style:none;align-items:center}
+nav ul a{text-decoration:none;font-size:.8rem;color:var(--muted)}
+nav ul a:hover{color:var(--wine)}
+section{padding:84px 0}
+h2{font:500 clamp(2rem,5.5vw,3rem)/1.15 'Cormorant Garamond',serif;text-align:center;color:var(--wine)}
+.tag{text-align:center;font-size:.72rem;letter-spacing:.25em;color:var(--gold);font-weight:600;margin-bottom:8px;text-transform:uppercase}
+.sub{text-align:center;color:var(--muted);max-width:560px;margin:12px auto 40px}
+/* hero */
+.hero{padding:70px 0 60px;background:radial-gradient(circle at 80% 10%,#f1dfc6,transparent 45%),radial-gradient(circle at 10% 90%,#f3d9de,transparent 40%)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero .eyebrow{font-size:.75rem;letter-spacing:.22em;color:var(--gold);font-weight:600}
+.hero h1{font:500 clamp(2.6rem,7vw,4.6rem)/1.05 'Cormorant Garamond',serif;color:var(--wine);margin:12px 0}
+.hero h1 em{font-family:'Great Vibes',cursive;font-style:normal;color:var(--gold);font-size:1.15em}
+.hero p.lead{color:var(--muted);max-width:480px}
+.hero .mal{margin:14px 0 26px;font-size:1rem;color:var(--ink)}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.price-chip{display:inline-block;margin-top:22px;padding:6px 16px;border:1px dashed var(--gold);border-radius:30px;font-size:.8rem;color:var(--wine);font-weight:600}
+/* phone mock */
+.phone{width:min(270px,70vw);margin:0 auto;aspect-ratio:9/18;border-radius:34px;background:var(--ink);padding:10px;box-shadow:0 30px 60px rgba(70,20,35,.28);transform:rotate(3deg)}
+.screen{height:100%;border-radius:26px;background:linear-gradient(180deg,#fffaf2,#f6e7d2);text-align:center;padding:30px 18px;position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;gap:6px}
+.screen::before{content:"";position:absolute;inset:8px;border:1px solid rgba(184,146,58,.5);border-radius:20px;pointer-events:none}
+.screen .a{font-size:.55rem;letter-spacing:.2em;color:var(--gold);font-weight:600;margin-top:6px}
+.screen .n{font:400 2.1rem/1.1 'Great Vibes';color:var(--wine)}
+.screen .d{font:600 .85rem 'Cormorant Garamond';color:var(--ink)}
+.screen .cd{display:flex;gap:6px;margin-top:8px}
+.screen .cd b{background:#fff;border:1px solid var(--line);border-radius:8px;padding:5px 7px;font:600 .9rem 'Cormorant Garamond';color:var(--wine);min-width:34px}
+.screen .cd b small{display:block;font:400 .45rem 'Montserrat';color:var(--muted)}
+.screen .mini{margin-top:auto;display:flex;gap:6px}
+.screen .mini i{font-style:normal;font-size:.55rem;border:1px solid var(--wine);border-radius:20px;padding:3px 9px;color:var(--wine)}
+/* grids */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 22px;text-align:center;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(110,31,54,.1)}
+.card .ic{font-size:2rem;margin-bottom:8px}
+.card h3{font:600 1.45rem 'Cormorant Garamond',serif;color:var(--wine)}
+.card p{font-size:.84rem;color:var(--muted)}
+.feat .card{text-align:left}
+.band{background:var(--soft)}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;margin-top:10px}
+.step{position:relative;padding:30px 22px 22px;background:var(--card);border-radius:18px;border:1px solid var(--line)}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:-18px;left:22px;width:38px;height:38px;border-radius:50%;background:var(--wine);color:#fff;display:grid;place-items:center;font:600 1.2rem 'Cormorant Garamond'}
+.step h3{font:600 1.35rem 'Cormorant Garamond';color:var(--wine)}
+.step p{font-size:.85rem;color:var(--muted)}
+/* pricing */
+.price{max-width:460px;margin:0 auto;background:var(--card);border:1px solid var(--gold);border-radius:240px 240px 20px 20px;padding:64px 28px 36px;text-align:center;position:relative;box-shadow:0 20px 50px rgba(110,31,54,.12)}
+.price::after{content:"";position:absolute;inset:8px;border:1px solid var(--line);border-radius:232px 232px 13px 13px;pointer-events:none}
+.price .amt{font:500 4.4rem/1 'Cormorant Garamond';color:var(--wine)}
+.price .amt small{font-size:1.5rem;vertical-align:top}
+.price .per{color:var(--muted);font-size:.85rem;margin-bottom:18px}
+.price ul{list-style:none;text-align:left;max-width:300px;margin:0 auto 24px;position:relative;z-index:1}
+.price li{padding:5px 0 5px 26px;position:relative;font-size:.87rem}
+.price li::before{content:"✦";position:absolute;left:0;color:var(--gold)}
+.url-demo{margin:30px auto 0;max-width:520px;text-align:center;background:var(--card);border:1px dashed var(--gold);border-radius:14px;padding:16px;font-size:.9rem}
+.url-demo b{color:var(--wine)}
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:10px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px 24px}
+.panel h3{font:600 1.6rem 'Cormorant Garamond';color:var(--wine);margin-bottom:12px}
+.row{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:.9rem;word-break:break-all}
+.row:last-of-type{border:0}
+.row span{font-size:1.3rem}
+form{display:grid;gap:11px}
+input,select,textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font:.88rem 'Montserrat',sans-serif;color:var(--ink)}
+footer{background:var(--wine);color:#f6e7d2;text-align:center;padding:34px 20px calc(34px + env(safe-area-inset-bottom,0));font-size:.8rem}
+footer .logo{color:#f6e7d2;font-size:2rem}
+footer a{color:#e6c978;text-decoration:none}
+.wa-float{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0));z-index:40;width:54px;height:54px;border-radius:50%;background:#1f8f4e;color:#fff;display:grid;place-items:center;font-size:1.5rem;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media(max-width:760px){.hero .wrap,.contact{grid-template-columns:1fr}nav ul li:not(:last-child){display:none}.hero{padding-top:40px}.phone{transform:none}section{padding:64px 0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
 </head>
 <body>
-  <div id="loader" class="loader"><div class="loader-ring"></div><span>Preparing your invitation…</span></div>
 
-  <!-- Opening card -->
-  <section id="opening" class="opening" aria-label="Wedding invitation cover">
-    <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
-    <div class="cover-card" id="coverCard">
-      <div class="cover-inner">
-        <div class="ornament">❦</div>
-        <p class="eyebrow">Together with their families</p>
-        <h1>Wedding<br><span>Invitation</span></h1>
-        <div class="names-cover"><span data-bride>Amelia</span><i>&</i><span data-groom>William</span></div>
-        <div class="cover-date" data-date-label>Saturday · 12 December 2026</div>
-        <button class="open-btn" id="openInvitation" type="button">
-          <span class="ribbon-knot">◆</span>
-          <span>Click to Open</span>
-        </button>
-      </div>
-      <div class="ribbon ribbon-v"></div>
-      <div class="ribbon ribbon-h"></div>
+<nav><div class="wrap">
+  <a class="logo script" href="#top">Warmly Invites<small>DIGITAL INVITATIONS</small></a>
+  <ul><li><a href="#occasions">Occasions</a></li><li><a href="#features">Features</a></li><li><a href="#how">How it works</a></li><li><a href="#pricing">Pricing</a></li><li><a class="btn" href="#contact" style="padding:9px 20px">Order now</a></li></ul>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <p class="eyebrow">E-INVITATION WEBSITES</p>
+    <h1>Your celebration, <em>one beautiful</em> link</h1>
+    <p class="lead">Wedding, housewarming, birthday and more. We design an elegant invitation page for you, with countdown, Google Maps, wishes and WhatsApp sharing, so guests get everything in one tap.</p>
+    <p class="mal ml">നിങ്ങളുടെ വിശേഷങ്ങൾക്ക് മനോഹരമായ ഡിജിറ്റൽ ക്ഷണക്കത്ത്.</p>
+    <div class="acts">
+      <a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/918848237036?text=Hi%2C%20I%20would%20like%20an%20e-invitation%20page.">Chat on WhatsApp</a>
+      <a class="btn ghost" href="#pricing">See pricing</a>
     </div>
-    <p class="tap-hint">A little invitation, sealed with love</p>
-  </section>
+    <span class="price-chip">₹1,000 per invitation page</span>
+  </div>
+  <div class="phone" aria-hidden="true"><div class="screen">
+    <div class="a">TOGETHER WITH THEIR FAMILIES</div>
+    <div class="n">Anu &amp; Rahul</div>
+    <div class="d">Sunday, 12 April 2027</div>
+    <div class="cd"><b>42<small>DAYS</small></b><b>08<small>HRS</small></b><b>15<small>MIN</small></b></div>
+    <div class="mini"><i>Map</i><i>Calendar</i><i>Share</i></div>
+  </div></div>
+</div></header>
 
-  <!-- Main invitation -->
-  <main id="invitation" class="invitation" aria-hidden="true">
-    <nav class="nav">
-      <a href="#home" class="brand">A<span>&</span>W</a>
-      <div class="nav-links">
-        <a href="#story">Our Story</a><a href="#event">The Day</a><a href="#gallery">Gallery</a><a href="#rsvp">RSVP</a>
-      </div>
-      <button id="musicToggle" class="icon-btn" aria-label="Toggle music">♫</button>
-    </nav>
+<section id="occasions"><div class="wrap">
+  <p class="tag">Occasions</p><h2>An invitation for every moment</h2>
+  <p class="sub">Each page is designed around your event, your language and your family's traditions.</p>
+  <div class="grid">
+    <div class="card rv"><div class="ic">💍</div><h3>Wedding &amp; Nikah</h3><p>Muslim, Hindu and Christian wedding styles, with family details and schedule.</p></div>
+    <div class="card rv"><div class="ic">🏡</div><h3>Housewarming</h3><p>Griha pravesh invitations with muhurtham time and directions to your new home.</p></div>
+    <div class="card rv"><div class="ic">🎂</div><h3>Birthday</h3><p>Colourful pages for first birthdays, milestones and surprise parties.</p></div>
+    <div class="card rv"><div class="ic">💐</div><h3>Engagement</h3><p>Betrothal and engagement ceremonies, with a graceful design.</p></div>
+    <div class="card rv"><div class="ic">👶</div><h3>Baby &amp; Naming</h3><p>Baby shower, ear-piercing and naming ceremony invitations.</p></div>
+    <div class="card rv"><div class="ic">🎉</div><h3>Anniversary &amp; more</h3><p>Anniversaries, shop openings, inaugurations and any special gathering.</p></div>
+  </div>
+</div></section>
 
-    <header id="home" class="hero">
-      <div class="hero-overlay"></div>
-      <div class="hero-content reveal">
-        <p class="script">We are getting married</p>
-        <h2><span data-bride>Amelia</span> <b>&</b> <span data-groom>William</span></h2>
-        <p class="hero-date" data-date-label>Saturday · 12 December 2026</p>
-        <div class="divider"><span>✦</span></div>
-        <p class="hero-location" data-venue>The Grand Garden Auditorium</p>
-        <a href="#event" class="gold-btn">Explore Invitation</a>
-      </div>
-      <div class="scroll">SCROLL <span>↓</span></div>
-    </header>
+<section class="band" id="features"><div class="wrap feat">
+  <p class="tag">What's inside</p><h2>Everything guests need</h2>
+  <p class="sub">Your invitation works like a small website that opens perfectly on every phone.</p>
+  <div class="grid">
+    <div class="card rv"><h3>⏳ Live countdown</h3><p>A timer to the big day, shown right on the page.</p></div>
+    <div class="card rv"><h3>📍 Google Maps</h3><p>Venue map embedded, with a one-tap directions button.</p></div>
+    <div class="card rv"><h3>💬 WhatsApp sharing</h3><p>Guests can forward the invitation to family and friends easily.</p></div>
+    <div class="card rv"><h3>🗓 Add to calendar</h3><p>Guests save the date to their phone calendar in a tap.</p></div>
+    <div class="card rv"><h3>🌐 English &amp; Malayalam</h3><p>Bilingual pages, so every relative can read it comfortably.</p></div>
+    <div class="card rv"><h3>🎶 Music &amp; wishes</h3><p>Background music and a wishes wall for blessings.</p></div>
+  </div>
+  <div class="url-demo rv">Your own link, like <b>yourname.warmlyinvites.com</b></div>
+</div></section>
 
-    <section class="intro section reveal" id="story">
-      <div class="section-tag">Our beginning</div>
-      <h3>A love story written<br>in <em>every little moment.</em></h3>
-      <p class="lead">Two hearts, two families, one beautiful journey. With grateful hearts, we invite you to celebrate the beginning of our forever.</p>
-      <div class="couple-photos">
-        <div class="photo-frame"><img data-bride-photo src="assets/images/bride-placeholder.svg" alt="Bride portrait"></div>
-        <div class="ampersand">&</div>
-        <div class="photo-frame photo-offset"><img data-groom-photo src="assets/images/groom-placeholder.svg" alt="Groom portrait"></div>
-      </div>
-      <div class="couple-names"><span data-bride>Amelia Rose</span><i>&</i><span data-groom>William James</span></div>
-    </section>
+<section id="how"><div class="wrap">
+  <p class="tag">Simple process</p><h2>From details to your link</h2>
+  <p class="sub">No design work for you. Just send us the information.</p>
+  <div class="steps" style="margin-top:36px">
+    <div class="step rv"><h3>Send your details</h3><p>Names, date, time, venue, family details and photos, over WhatsApp or the form below.</p></div>
+    <div class="step rv"><h3>We design your page</h3><p>We build your invitation in a style that fits your event, and share a preview with you.</p></div>
+    <div class="step rv"><h3>Share with everyone</h3><p>You receive your personal link to send on WhatsApp, Instagram and anywhere else.</p></div>
+  </div>
+</div></section>
 
-    <section class="quote-section">
-      <div class="quote-inner reveal">
-        <div class="quote-mark">“</div>
-        <p>Whatever our souls are made of,<br>his and hers are the same.</p>
-        <small>— Emily Brontë</small>
-      </div>
-    </section>
+<section class="band" id="pricing"><div class="wrap">
+  <p class="tag">Pricing</p><h2>One simple price</h2>
+  <p class="sub">No packages to compare. Every invitation page costs the same.</p>
+  <div class="price rv">
+    <div class="amt"><small>₹</small>1,000</div>
+    <div class="per">per web page</div>
+    <ul>
+      <li>Custom designed invitation page</li>
+      <li>Countdown timer</li>
+      <li>Google Maps and directions</li>
+      <li>WhatsApp sharing and add to calendar</li>
+      <li>Mobile-friendly design</li>
+      <li>Your own yourname.warmlyinvites.com link</li>
+    </ul>
+    <a class="btn" href="#contact" style="position:relative;z-index:1">Order your invitation</a>
+  </div>
+</div></section>
 
-    <section id="event" class="event section">
-      <div class="section-tag reveal">Save the date</div>
-      <h3 class="reveal">The <em>Wedding Day</em></h3>
-      <div class="countdown reveal" id="countdown">
-        <div><strong id="days">00</strong><span>Days</span></div><i>:</i>
-        <div><strong id="hours">00</strong><span>Hours</span></div><i>:</i>
-        <div><strong id="minutes">00</strong><span>Minutes</span></div><i>:</i>
-        <div><strong id="seconds">00</strong><span>Seconds</span></div>
-      </div>
+<section id="contact"><div class="wrap">
+  <p class="tag">Contact</p><h2>Let's make your invitation</h2>
+  <p class="sub">Tell us about your event, and we will get back to you on WhatsApp.</p>
+  <div class="contact">
+    <div class="panel rv">
+      <h3>Talk to us</h3>
+      <a class="row" target="_blank" rel="noopener" href="https://wa.me/918848237036"><span>💬</span>WhatsApp: +91 88482 37036</a>
+      <a class="row" href="tel:+918848237036"><span>📞</span>Call: +91 88482 37036</a>
+      <a class="row" href="mailto:binukallara@gmail.com"><span>✉️</span>binukallara@gmail.com</a>
+    </div>
+    <div class="panel rv">
+      <h3>Quick order</h3>
+      <form id="of">
+        <input id="fn" required placeholder="Your name" autocomplete="name">
+        <select id="fe" required aria-label="Event type"><option value="">Event type</option><option>Wedding / Nikah</option><option>Housewarming</option><option>Birthday</option><option>Engagement</option><option>Baby / Naming ceremony</option><option>Other</option></select>
+        <input id="fd" placeholder="Event date (optional)">
+        <textarea id="fm" rows="3" placeholder="Anything we should know (optional)"></textarea>
+        <button class="btn wa" type="submit" style="justify-content:center">Send on WhatsApp</button>
+      </form>
+    </div>
+  </div>
+</div></section>
 
-      <div class="event-grid reveal">
-        <article class="event-card">
-          <div class="event-icon">◌</div><p class="event-time">04:30 PM</p><h4>The Ceremony</h4>
-          <p>Join us as we say “I do” surrounded by the people we love.</p>
-        </article>
-        <article class="event-card featured">
-          <div class="event-icon">♢</div><p class="event-time">06:30 PM</p><h4>Reception</h4>
-          <p>Good food, music, laughter and a celebration to remember.</p>
-        </article>
-        <article class="event-card">
-          <div class="event-icon">✦</div><p class="event-time">08:00 PM</p><h4>Dinner</h4>
-          <p>An evening of delicious food and wonderful company.</p>
-        </article>
-      </div>
+<footer>
+  <div class="logo script">Warmly Invites</div>
+  <p style="margin:6px 0 10px">Digital invitations for life's happy moments</p>
+  <p><a href="mailto:binukallara@gmail.com">binukallara@gmail.com</a> · <a href="https://wa.me/918848237036" target="_blank" rel="noopener">+91 88482 37036</a></p>
+  <p style="margin-top:10px;opacity:.7">© 2026 Warmly Invites · warmlyinvites.com</p>
+</footer>
 
-      <div class="venue reveal">
-        <div><p class="section-tag">Venue</p><h4 data-venue>The Grand Garden Auditorium</h4><p data-address>123 Celebration Avenue, Your City, Your Country</p></div>
-        <a class="gold-btn" data-map target="_blank" rel="noopener">Open Google Maps ↗</a>
-      </div>
-    </section>
+<a class="wa-float" target="_blank" rel="noopener" href="https://wa.me/918848237036?text=Hi%2C%20I%20would%20like%20an%20e-invitation%20page." aria-label="Chat on WhatsApp">💬</a>
 
-    <section class="timeline section">
-      <div class="section-tag reveal">Wedding details</div><h3 class="reveal">A day full of <em>beautiful moments</em></h3>
-      <div class="timeline-list">
-        <div class="timeline-item reveal"><time>03:30 PM</time><div><b>Guest Arrival</b><p>Welcome drinks & seating</p></div></div>
-        <div class="timeline-item reveal"><time>04:30 PM</time><div><b>Wedding Ceremony</b><p>The moment we say “forever”</p></div></div>
-        <div class="timeline-item reveal"><time>06:30 PM</time><div><b>Reception</b><p>Celebrate, laugh & make memories</p></div></div>
-        <div class="timeline-item reveal"><time>08:00 PM</time><div><b>Dinner & Dancing</b><p>Let the celebration begin</p></div></div>
-      </div>
-    </section>
-
-    <section id="gallery" class="gallery section">
-      <div class="section-tag reveal">Captured moments</div><h3 class="reveal">Our <em>memories</em></h3>
-      <div class="gallery-grid reveal">
-        <button class="gallery-item tall" data-image="assets/images/gallery-1.svg"><img src="assets/images/gallery-1.svg" alt="Wedding memory"></button>
-        <button class="gallery-item" data-image="assets/images/gallery-2.svg"><img src="assets/images/gallery-2.svg" alt="Wedding memory"></button>
-        <button class="gallery-item" data-image="assets/images/gallery-3.svg"><img src="assets/images/gallery-3.svg" alt="Wedding memory"></button>
-        <button class="gallery-item wide" data-image="assets/images/gallery-4.svg"><img src="assets/images/gallery-4.svg" alt="Wedding memory"></button>
-      </div>
-    </section>
-
-    <section id="rsvp" class="rsvp section">
-      <div class="rsvp-card reveal">
-        <div class="section-tag">Kindly reply</div>
-        <h3>Will you <em>join us?</em></h3>
-        <p>Please let us know if you'll be celebrating with us.</p>
-        <form id="rsvpForm">
-          <input name="name" required placeholder="Your name" autocomplete="name">
-          <select name="attendance" required><option value="">Will you attend?</option><option>Joyfully attending</option><option>Sorry, can't attend</option></select>
-          <input name="guests" type="number" min="1" max="10" value="1" placeholder="Number of guests">
-          <textarea name="message" rows="3" placeholder="A little message (optional)"></textarea>
-          <button class="gold-btn" type="submit">Send RSVP</button>
-        </form>
-        <div id="rsvpMessage" class="form-message" role="status"></div>
-      </div>
-    </section>
-
-    <section class="closing">
-      <div class="closing-content reveal"><div class="ornament">❦</div><p class="script">With love,</p><h3><span data-bride>Amelia</span> <b>&</b> <span data-groom>William</span></h3><p>We can't wait to celebrate with you.</p></div>
-    </section>
-
-    <footer><span>Made with love</span><b> A & W </b><span data-year>2026</span></footer>
-  </main>
-
-  <div id="lightbox" class="lightbox" aria-hidden="true"><button id="closeLightbox">×</button><img id="lightboxImg" alt=""></div>
-  <audio id="weddingMusic" loop preload="none"></audio>
-  <script src="assets/js/config.js"></script>
-  <script src="assets/js/script.js"></script>
+<script>
+(function(){
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12}):null;
+  document.querySelectorAll('.rv').forEach(function(el){io?io.observe(el):el.classList.add('in')});
+  document.getElementById('of').addEventListener('submit',function(e){
+    e.preventDefault();
+    var g=function(i){return document.getElementById(i).value.trim()};
+    var t='Hi, I would like an e-invitation page.\nName: '+g('fn')+'\nEvent: '+g('fe')+(g('fd')?'\nDate: '+g('fd'):'')+(g('fm')?'\nNotes: '+g('fm'):'');
+    window.open('https://wa.me/918848237036?text='+encodeURIComponent(t),'_blank','noopener');
+  });
+})();
+</script>
 </body>
 </html>
